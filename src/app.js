@@ -136,8 +136,6 @@ function render() {
   $('#pause-overlay').hidden = !game.paused;
   $('#win-overlay').hidden = !game.won;
 
-  const selVal = selected >= 0 ? game.values[selected] : 0;
-  const peers = selected >= 0 ? new Set(PEERS[selected]) : new Set();
   const board = $('#board'); board.innerHTML = '';
   game.values.forEach((v, i) => {
     const c = document.createElement('button');
@@ -145,8 +143,6 @@ function render() {
     if (i % 9 === 2 || i % 9 === 5) c.classList.add('box-r');
     if (((i / 9) | 0) === 2 || ((i / 9) | 0) === 5) c.classList.add('box-b');
     if (i === selected) c.classList.add('selected');
-    else if (selVal && v === selVal) c.classList.add('same');
-    else if (peers.has(i)) c.classList.add('peer');
     if (prefs.check && v && !game.given[i] && v !== game.solution[i]) c.classList.add('wrong');
     c.setAttribute('role', 'gridcell');
     c.setAttribute('aria-label', `Row ${((i / 9) | 0) + 1} column ${i % 9 + 1}${v ? ' ' + v : ' empty'}`);

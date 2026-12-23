@@ -22,7 +22,8 @@ Shared tokens in `src/styles/tokens.css`.
   (1–9, arrows, Delete, N for notes, Ctrl/Cmd+Z undo), notes/pencil mode
   with peer-note cleanup, erase, undo (100 steps), hint (fills selected or
   first wrong cell, counted), mistake checking toggle (default on; mistakes
-  counted, no forced loss), same-number/peer highlighting, timer, pause
+  counted, no forced loss), selected-cell highlighting only (no
+  same-number or peer shading that hints where a digit belongs), timer, pause
   overlay, win celebration + share result.
 - Stats per difficulty (played/won/best/average) and daily streak in
   localStorage; in-progress game saves and resumes.

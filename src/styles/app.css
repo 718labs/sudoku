@@ -3,11 +3,11 @@
 html[data-theme="light"]{
   --color-bg:#F1F5F9;--color-surface:#FFFFFF;--color-surface-elevated:#E2E8F0;
   --color-border:#CBD5E1;--color-ivory:#0F172A;--color-muted:#64748B;
-  --cell-given:#0F172A;--cell-user:#047857;--cell-peer:rgba(16,185,129,.10);
-  --cell-same:rgba(245,158,11,.28);--cell-sel:rgba(16,185,129,.32);
+  --cell-given:#0F172A;--cell-user:#047857;--control-active:rgba(16,185,129,.10);
+  --cell-sel:rgba(16,185,129,.32);
 }
-:root{--cell-given:#F8FAFC;--cell-user:#34D399;--cell-peer:rgba(52,211,153,.10);
-  --cell-same:rgba(245,158,11,.30);--cell-sel:rgba(52,211,153,.34)}
+:root{--cell-given:#F8FAFC;--cell-user:#34D399;--control-active:rgba(52,211,153,.10);
+  --cell-sel:rgba(52,211,153,.34)}
 body{margin:0;background:var(--color-bg);color:var(--color-ivory);
   font-family:var(--font-body);font-size:var(--text-body-size);line-height:var(--text-body-lh);
   -webkit-font-smoothing:antialiased;min-height:100vh}
@@ -62,8 +62,6 @@ button{font:inherit;color:inherit;cursor:pointer}
 .cell.box-r{border-right:2px solid var(--color-muted)}
 .cell.box-b{border-bottom:2px solid var(--color-muted)}
 .cell.given{color:var(--cell-given)}
-.cell.peer{background:var(--cell-peer)}
-.cell.same{background:var(--cell-same)}
 .cell.selected{background:var(--cell-sel);box-shadow:inset 0 0 0 2px var(--color-primary)}
 .cell.wrong{color:var(--color-error);animation:shake .3s ease}
 .cell.hinted{color:var(--color-accent)}
@@ -86,7 +84,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .tool-btn span{font-size:12px;color:var(--color-muted);font-weight:600}
 .tool-btn em{position:absolute;top:5px;right:8px;font-style:normal;font-size:10px;
   color:var(--color-muted);font-weight:700}
-.tool-btn[aria-pressed="true"]{border-color:var(--color-primary);background:var(--cell-peer)}
+.tool-btn[aria-pressed="true"]{border-color:var(--color-primary);background:var(--control-active)}
 .tool-btn[aria-pressed="true"] em{color:var(--color-primary-focus)}
 .tool-btn:active{transform:scale(.96)}
 .pad{display:grid;grid-template-columns:repeat(9,1fr);gap:var(--space-xs)}
