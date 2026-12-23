@@ -1,4 +1,4 @@
-import { DIFFICULTIES, PEERS, generatePuzzle, generateDaily, todayStr, isComplete } from './engine.js';
+import { DIFFICULTIES, generatePuzzle, generateDaily, todayStr, isComplete } from './engine.js';
 
 const $ = (s) => document.querySelector(s);
 const SAVE_KEY = 'sudoku-save-v1', STATS_KEY = 'sudoku-stats-v1', PREF_KEY = 'sudoku-prefs-v1';
@@ -72,10 +72,7 @@ function place(i, v) {
   snapshot();
   game.values[i] = v; game.notes[i] = []; game.hinted[i] = false;
   if (v && prefs.check && v !== game.solution[i]) { game.mistakes++; beep(180, 0.15, 'square', 0.04); }
-  else if (v) {
-    beep(700, 0.05);
-    for (const p of PEERS[i]) game.notes[p] = game.notes[p].filter(x => x !== v);
-  }
+  else if (v) beep(700, 0.05);
   save(); render(); checkWin();
 }
 function hint() {
@@ -86,7 +83,6 @@ function hint() {
   if (i < 0) return;
   snapshot(); selected = i;
   game.values[i] = game.solution[i]; game.notes[i] = []; game.hinted[i] = true; game.hints++;
-  for (const p of PEERS[i]) game.notes[p] = game.notes[p].filter(x => x !== game.values[i]);
   beep(880, 0.09); save(); render(); checkWin();
 }
 function checkWin() {

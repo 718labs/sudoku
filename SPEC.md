@@ -19,8 +19,9 @@ Shared tokens in `src/styles/tokens.css`.
 - **Daily puzzle**: date-seeded (mulberry32), same puzzle for everyone,
   difficulty rotates by weekday; streak + solved dates in localStorage.
 - Play: tap cell + number pad (with remaining counts), full keyboard
-  (1–9, arrows, Delete, N for notes, Ctrl/Cmd+Z undo), notes/pencil mode
-  with peer-note cleanup, erase, undo (100 steps), hint (fills selected or
+  (1–9, arrows, Delete, N for notes, Ctrl/Cmd+Z undo), player-managed
+  notes/pencil mode (placing a digit or using a hint never auto-removes
+  that digit from peers' notes), erase, undo (100 steps), hint (fills selected or
   first wrong cell, counted), mistake checking toggle (default on; mistakes
   counted, no forced loss), selected-cell highlighting only (no
   same-number or peer shading that hints where a digit belongs), timer, pause

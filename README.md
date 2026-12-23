@@ -6,7 +6,7 @@ Modern, mobile-first, client-only Sudoku — part of the 718labs games collectio
 
 - Daily puzzle (same for everyone, streak tracking) plus Easy / Medium / Hard / Expert
 - Every puzzle generated in your browser with a guaranteed unique solution
-- Notes mode, hints, undo, mistake checking, timer, pause, stats
+- Player-managed notes mode (no automatic peer-note cleanup), hints, undo, mistake checking, timer, pause, stats
 - Light/dark themes, sounds with mute, keyboard support
 - No account, no server — progress stays in your browser
 
