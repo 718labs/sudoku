@@ -1,14 +1,14 @@
 // sudoku service worker. Cache version is tied to the asset version in
-// index.html (?v=20261223-9a386b0); bump both together on CSS/JS changes.
-const CACHE = "sudoku-20261223-9a386b0";
+// index.html (?v=20261223-48671c5); bump both together on CSS/JS changes.
+const CACHE = "sudoku-20261223-48671c5";
 const SHELL = [
   "./",
   "./index.html",
   "./manifest.webmanifest",
-  "./src/styles/tokens.css?v=20261223-9a386b0",
-  "./src/styles/app.css?v=20261223-9a386b0",
-  "./src/app.js?v=20261223-9a386b0",
-  "./src/pwa.js?v=20261223-9a386b0",
+  "./src/styles/tokens.css?v=20261223-48671c5",
+  "./src/styles/app.css?v=20261223-48671c5",
+  "./src/app.js?v=20261223-48671c5",
+  "./src/pwa.js?v=20261223-48671c5",
   "./src/engine.js",
   "./favicon.ico",
   "./favicon-32.png",

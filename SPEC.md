@@ -48,9 +48,11 @@ uniqueness/clue ranges per difficulty, seed + daily determinism, speed.
 - `sw.js`: precaches the app shell (index, versioned CSS/JS, manifest,
   icons); cache-first static assets, network-first navigation with cache
   fallback; `skipWaiting`/`clients.claim`; old caches deleted on activate.
-- Cache name is tied to the asset version (`?v=20261223-9a386b0` in
+- Cache name is tied to the asset version (`?v=20261223-48671c5` in
   `index.html`): **bump the asset version and the `sw.js` CACHE name
   together** on every CSS/JS change, or installed PWAs keep stale assets.
-- Install affordance: `beforeinstallprompt` button where supported; iOS
+- Install affordance:
+- Rules/help includes permanent “Install on your phone” instructions
+  (Android, iPhone/iPad Safari, desktop Chrome/Edge). `beforeinstallprompt` button where supported; iOS
   Share → Add to Home Screen hint. Dismissible, remembered in
   localStorage; hidden when already running standalone.
