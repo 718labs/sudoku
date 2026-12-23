@@ -41,3 +41,16 @@ Favicons: `favicon.ico`, `favicon-32.png`, `apple-touch-icon.png`,
 `npm test` — engine tests: peers, solver, solution counting, generator
 uniqueness/clue ranges per difficulty, seed + daily determinism, speed.
 `npm run check` — syntax check.
+
+## PWA (installable)
+- `manifest.webmanifest`: standalone display, theme/background from game
+  tokens, 192/512 `any` icons + 512 `maskable` icon (safe-zone padded).
+- `sw.js`: precaches the app shell (index, versioned CSS/JS, manifest,
+  icons); cache-first static assets, network-first navigation with cache
+  fallback; `skipWaiting`/`clients.claim`; old caches deleted on activate.
+- Cache name is tied to the asset version (`?v=20261223-9a386b0` in
+  `index.html`): **bump the asset version and the `sw.js` CACHE name
+  together** on every CSS/JS change, or installed PWAs keep stale assets.
+- Install affordance: `beforeinstallprompt` button where supported; iOS
+  Share → Add to Home Screen hint. Dismissible, remembered in
+  localStorage; hidden when already running standalone.

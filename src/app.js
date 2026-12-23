@@ -1,3 +1,4 @@
+import './pwa.js?v=20261223-9a386b0';
 import { DIFFICULTIES, generatePuzzle, generateDaily, todayStr, isComplete } from './engine.js';
 
 const $ = (s) => document.querySelector(s);
